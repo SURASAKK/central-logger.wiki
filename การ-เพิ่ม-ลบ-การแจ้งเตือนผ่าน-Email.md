@@ -1,0 +1,6 @@
+* ผู้ใช้งานสามารถกำหนดอีเมล์หลักที่ไว้สำหรับแจ้งเตือน Critical ได้โดยการกำหนดค่าภายในไฟล์ AppSettings <br><br>
+    * ตัวอย่าง<br>
+    `"Email": {
+        "Account": "xxxx@gmail.com",
+        "Password": "admin1234"
+    }`
