@@ -8,11 +8,11 @@
    ![sss](https://www.img.live/images/2018/10/02/sss.png)<br><br>
 * ผู้ใช้งานเลือกวันที่จะดูสถิติการเกิด Log ได้โดยคลิกที่เมนูที่อยู่ทางด้านล่างนี้<br><br>
    ![ssschart](https://www.img.live/images/2018/10/02/ssschart.png)<br><br>
-* สามารถเพิ่ม ลบ ผู้ใช้งานได้ที่หน้า User<br><br>
+* ผู้ใช้งานสามารถเพิ่ม ลบ ผู้ใช้งานได้ที่หน้า User<br><br>
    ![User](https://www.img.live/images/2018/10/02/User.png)<br><br>
 * ผู้ใช้งานสามารถเพิ่ม ลบ แก้ไข การแจ้งเตือน Log ผ่านอีเมล์ได้ที่หน้า Email<br><br>
    ![Email](https://www.img.live/images/2018/10/02/Email.png)<br><br>
-* ผู้ใช้งานสามารถติดตามการแจ้งเตือนผ่านLine ได้โดยการสแกนQRโค้ดที่อยู่ด้านล่างนี้หรือพิมCentralLoggerที่ช่องค้นหาของLine<br><br><br><br>
+* ผู้ใช้งานสามารถติดตามการแจ้งเตือนผ่านLine ได้โดยการสแกนQRโค้ดที่อยู่ด้านล่างนี้หรือพิมCentralLoggerที่ช่องค้นหาของLine<br><br>
    ![Line](https://www.img.live/images/2018/10/02/Line.png)<br><br>
 
 
